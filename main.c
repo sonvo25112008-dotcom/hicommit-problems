@@ -10,7 +10,7 @@ int main() {
     Tong_tien_dien = 50LL*1678 + (k-50)*1734;
   }
   else if (k <= 200){
-    Tong_tien_dien = 50LL*1678 + (k-50)*1734 + (k-200)*2014;
+    Tong_tien_dien = 50LL*1678 + 50LL*1734 + (k-100)*2014;
   }
   printf ("%lld", Tong_tien_dien);
   return 0;
