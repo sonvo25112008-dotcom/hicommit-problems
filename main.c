@@ -12,5 +12,6 @@ int main() {
   else{
     Tien = 1*15000 + 4*13000 + (d-5)*11000;
   }
+  printf ("%d\n"(int)Tien);
   return 0;
 }
