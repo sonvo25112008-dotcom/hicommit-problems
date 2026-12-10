@@ -1,11 +1,12 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+  double w, h, BMI;
+  scanf ("%if%if", &w, &h);
+  BMI = w/((h/100)*(h/100));
 
-    return 0;
+  if (BMI < 18.5){
+    printf ("UNDERWEIGHT")
+  }
+  return 0;
 }
