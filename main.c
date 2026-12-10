@@ -12,5 +12,5 @@ int main() {
   else{
     Tien = 1*15000 + 4*13000 + (d-5)*11000;
   }
-  return 0
+  return 0;
 }
