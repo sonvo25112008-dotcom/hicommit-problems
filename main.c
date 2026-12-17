@@ -1,11 +1,12 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
+  int main() {
+    float dtb;
+    scanf ("%f", &dtb);
+    if ((dtb>=9.0)&&(dtb<=10)){
+      printf ("A")
+    }
+  }
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  return 0;
 }
