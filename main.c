@@ -32,7 +32,7 @@ int main() {
       }
     }
     else {
-      if (d<=20) {
+      if (d<=28) {
         printf ("VALID");
       }
       else {
