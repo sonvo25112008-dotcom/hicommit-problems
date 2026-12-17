@@ -1,11 +1,26 @@
-// HICOMMIT TEMPLATE FOR C
+
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+    int n, dem = 0;
+
+    scanf("%d", &n);
+
+    if (n < 2) {
+        printf("NO");
+    } else {
+        for (int i = 1; i <= n; i++) {
+            if (n % i == 0) {
+                dem++;
+            }
+        }
+
+        if (dem == 2) {
+            printf("YES");
+        } else {
+            printf("NO");
+        }
+    }
 
     return 0;
 }
