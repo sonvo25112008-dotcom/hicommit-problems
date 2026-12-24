@@ -8,8 +8,9 @@ int main() {
     dem=1;
   }
   else {
-    while {
+    while (n>0) {
       dem++;
+      n/10;
     }
   }
     return 0;
