@@ -7,8 +7,8 @@ int main() {
     scanf("%d", &n);
 
     while (n > 0) {
-        tong += n % 100;
-        n /= 100;
+        tong += n % 1000;
+        n /= 1000;
     }
 
     printf("%d", tong);
