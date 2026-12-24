@@ -8,7 +8,9 @@ int main() {
     dem=1;
   }
   else {
-    
+    while {
+      
+    }
   }
     return 0;
 }
