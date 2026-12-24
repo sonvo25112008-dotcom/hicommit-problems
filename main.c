@@ -7,8 +7,8 @@ int main() {
     scanf("%d %d", &a, &b);
 
     while (b != 0) {
-        r = a % b
-        a = b;
+        r = a % b;
+        a = b
         b = r;
     }
 
