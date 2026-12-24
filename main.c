@@ -4,10 +4,10 @@
 int main() {
     int n, dem = 0;
 
-    scanf("%d", &n);
+    scanf("%d", &n)
 
     if (n < 2) {
-        printf("NO");
+        printf("NO")
     } else {
         for (int i = 1; i <= n; i++) {
             if (n % i == 0) {
