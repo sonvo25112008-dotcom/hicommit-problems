@@ -18,7 +18,7 @@ int main() {
         if (dem == 2) {
             printf("YES");
         } else {
-            printf("NO");
+            printf
         }
     }
 
