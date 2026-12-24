@@ -8,8 +8,8 @@ int main() {
 
     while (b != 0) {
         r = a % b;
-        a = r;
-        b = a;
+        a = b;
+        b = r;
     }
 
     printf("%d", a);
