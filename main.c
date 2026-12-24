@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 int main() {
-    int n, x
+    int n, x;
     int duong = 0, am = 0, khong = 0;
 
     scanf("%d", &n);
@@ -12,7 +12,7 @@ int main() {
 
         if (x > 1) {
             duong++;
-        } else if (x < 1) {
+        } else if (x < 0) {
             am++;
         } else {
             khong++;
