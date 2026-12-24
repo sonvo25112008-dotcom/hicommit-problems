@@ -7,7 +7,7 @@ int main() {
     scanf("%d", &n);
 
     if (n < 2) {
-        printf("YES");
+        printf("NO");
     } else {
         for (int i = 1; i <= n; i++) {
             if (n % i == 0) {
