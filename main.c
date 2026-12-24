@@ -10,7 +10,7 @@ int main() {
     for (int i = 1; i <= n; i++) {
         scanf("%d", &x);
 
-        if (x > 1) {
+        if (x > 0) {
             duong++;
         } else if (x < 0) {
             am++;
