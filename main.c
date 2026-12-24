@@ -13,5 +13,6 @@ int main() {
       n/10;
     }
   }
+  printf ("%d", dem);
     return 0;
 }
