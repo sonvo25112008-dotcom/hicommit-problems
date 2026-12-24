@@ -9,7 +9,7 @@ int main() {
   }
   else {
     while {
-      
+      dem++;
     }
   }
     return 0;
