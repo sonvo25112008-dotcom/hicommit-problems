@@ -7,9 +7,9 @@ int main() {
     scanf("%d %d", &a, &b);
 
     while (b != 0) {
-        r = a % b;
-        a = r;
-        b = a;
+        r = a % b
+        a = b;
+        b = r;
     }
 
     printf("%d", a);
