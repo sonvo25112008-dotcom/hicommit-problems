@@ -4,7 +4,7 @@
 int main() {
     int n, tong = 0;
 
-    scanf("%d", &n);
+    scanf("%d", &n)
 
     while (n > 0) {
         tong += n % 10;
