@@ -12,7 +12,7 @@ int main() {
 
         if (x > 0) {
             duong++;
-        } else if (x < 0) {
+        } else if (x < 1) {
             am++;
         } else {
             khong++;
